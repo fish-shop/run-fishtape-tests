@@ -30,7 +30,7 @@ runs:
   using: 'composite'
   steps:
     - name: Install fisher
-      uses: fish-shop/install-plugin@20e60d7c76865cdc5bf8625bdd78f8e2cb344b57 # v2.3.131
+      uses: fish-shop/install-plugin@d66cbadfb05f94ba5debf4edc885ec2426bd7a65 # v2.3.132
       with:
         plugin-manager: fisher
         plugins: jorgebucaran/fishtape
